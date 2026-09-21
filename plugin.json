@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "samio-schools",
+  "version": "0.1.0",
+  "description": "Samio for Schools: official primary-school curriculum standards for 60+ countries, pricing, and (after connecting a teacher account) topic plans, lessons, teaching materials and challenges — via the Samio remote MCP server.",
+  "author": {
+    "name": "Samio Learning (Geekcow Creative Studio)",
+    "email": "info@samiolearning.com",
+    "url": "https://samiolearning.com"
+  },
+  "homepage": "https://samiolearning.com/developers#mcp",
+  "repository": "https://github.com/oleche/samio-plugin",
+  "license": "MIT",
+  "keywords": ["education", "curriculum", "primary-school", "teachers", "lesson-planning", "mcp", "samio"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Samio for Schools",
+        "shortDescription": "Official primary-school curriculum standards by country, plus teacher planning tools.",
+        "longDescription": "Look up what a country's official primary-school curriculum expects in maths, reading, grammar, science, physics, history, clock-reading or computing at a given grade or age — real units, skills, competencies and assessment criteria for 60+ countries, in the curriculum's own language. Connect your Samio for Schools teacher account to create topic plans, lessons, teaching materials and challenges for your own classes. No student names or results ever cross this connector.",
+        "category": "Education"
+      }
+    }
+  }
+}
