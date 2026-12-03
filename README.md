@@ -5,11 +5,11 @@ Public plugin package for the **Samio remote MCP server** (`https://mcp.samiolea
 | Skill | Use it when |
 |---|---|
 | `samio-setup` | the Samio tools are missing or a teacher tool asks to connect the account |
-| `samio-curriculum-lookup` | "what does grade 3 maths cover in Spain?" — official primary-school curricula, 60+ countries |
-| `samio-lesson-planning` | a connected teacher wants a term plan, week lessons, materials or a quiz for one of their classes |
-| `samio-worksheet-from-standard` | drafting a worksheet in chat, grounded in one official curriculum unit |
+| `samio-curriculum-lookup` | "what does grade 3 maths cover in Spain?" — primary-school curricula, 50 countries (56 curricula) |
+| `samio-lesson-planning` | a connected teacher wants a term plan, week lessons, materials, a quiz, or to see how a class is doing on its plan |
+| `samio-worksheet-from-standard` | drafting a worksheet in chat, grounded in one curriculum unit |
 
-The server and its tools are documented at https://samiolearning.com/developers#mcp. Four tools work without an account (curriculum coverage, standards search, unit detail, pricing); the teacher tools require connecting a Samio for Schools account through OAuth on samiolearning.com. No student names or results cross the connector.
+The server and its tools are documented at https://samiolearning.com/developers#mcp. The server has 19 tools. Four work without an account (curriculum coverage, standards search, unit detail, pricing); the 15 teacher tools require connecting a Samio for Schools account through OAuth on samiolearning.com. Challenges are created as drafts. No student names or individual results cross the connector.
 
 ## Layout
 

@@ -1,7 +1,7 @@
 {
   "name": "samio-schools",
-  "version": "0.1.0",
-  "description": "Samio for Schools: official primary-school curriculum standards for 60+ countries, pricing, and (after connecting a teacher account) topic plans, lessons, teaching materials and challenges — via the Samio remote MCP server.",
+  "version": "0.2.0",
+  "description": "Samio for Schools: primary-school curriculum standards for 50 countries (56 curricula), pricing, and (after connecting a teacher account) topic plans, lessons, teaching materials, draft challenges and class progress — via the Samio remote MCP server.",
   "author": {
     "name": "Samio Learning (Geekcow Creative Studio)",
     "email": "info@samiolearning.com",
@@ -10,5 +10,13 @@
   "homepage": "https://samiolearning.com/developers#mcp",
   "repository": "https://github.com/oleche/samio-plugin",
   "license": "MIT",
-  "keywords": ["education", "curriculum", "primary-school", "teachers", "lesson-planning", "mcp", "samio"]
+  "keywords": [
+    "education",
+    "curriculum",
+    "primary-school",
+    "teachers",
+    "lesson-planning",
+    "mcp",
+    "samio"
+  ]
 }
